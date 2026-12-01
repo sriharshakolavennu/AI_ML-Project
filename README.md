@@ -41,7 +41,7 @@ Demonstrates successful detection of workers wearing proper safety equipment.
 ### Demo 2 – PPE Violation Detection
 Demonstrates detection of workers violating safety rules, such as missing helmets or safety vests.
 
-[▶ Watch Demo 2 – PPE Violation Detection](Media/Demo-2.mp4)
+[▶ Watch Demo 2 – PPE Violation Detection](https://youtu.be/QhVPq8xkPWw)
 
 ---
 
