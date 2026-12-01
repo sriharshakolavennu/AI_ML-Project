@@ -50,8 +50,11 @@ Demonstrates detection of workers violating safety rules, such as missing helmet
 ### Image 1 – Perfect PPE Detection
 ![Perfect PPE Detection](Media/ig1.jpg)
 
-### Image 2 – PPE Violation Detection
-![PPE Violation Detection](Media/ig2.jpg)
+### Image 2 – PPE  Detection
+![PPE Detection](Media/ig2.jpg)
+
+### Image 3 - PPE Detection
+![PPE Detection](Media/ig3.jpg)
 
 ---
 
